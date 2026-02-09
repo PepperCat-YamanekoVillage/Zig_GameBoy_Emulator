@@ -48,12 +48,7 @@ pub const APU = struct {
         var isCH2Valid = true;
         var isCH3Valid = true;
         var isCH4Valid = true;
-        if (NR50 & 0b1000_1000 == 0) {
-            isCH1Valid = false;
-            isCH2Valid = false;
-            isCH3Valid = false;
-            isCH4Valid = false;
-        }
+
         if (NR51 & 0b0001_0001 == 0) isCH1Valid = false;
         if (NR51 & 0b0010_0010 == 0) isCH2Valid = false;
         if (NR51 & 0b0100_0100 == 0) isCH3Valid = false;
